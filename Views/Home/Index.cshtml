@@ -1,0 +1,17 @@
+﻿@model List<string>
+
+<div class="bg-primary text-white px-3 py-2 rounded fw-semibold mb-3">Sản phẩm mới nhất</div>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
+    @foreach (var p in Model)
+    {
+        <div class="col">
+            <div class="product h-100 p-2 border rounded">
+                <img src="~/images/noicom.jpg" alt="@p" class="img-fluid mb-2" />
+                <p class="mb-0">@p</p>
+            </div>
+        </div>
+    }
+</div>
+
+<div class="bg-primary text-white px-3 py-2 rounded fw-semibold mt-4 mb-3">Sản phẩm HOT</div>
+@await Component.InvokeAsync("HotProduct")

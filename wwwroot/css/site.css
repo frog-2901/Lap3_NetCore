@@ -1,0 +1,48 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+.section-title {
+    background: var(--bs-primary);
+    color: #fff;
+    padding: .5rem .75rem;
+    border-radius: .5rem;
+    font-weight: 600;
+}
+
+.product {
+    border: 1px solid #e5e7eb;
+    border-radius: .75rem;
+}
+.category-list li {
+    border: 1px solid #dee2e6; /* viền mỏng xám nhạt */
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+    .category-list li + li {
+        border-top: none; /* bỏ viền lặp giữa các item */
+    }
+
+    .category-list li:hover {
+        background: #f8f9fa; /* hiệu ứng hover */
+    }
